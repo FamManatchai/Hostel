@@ -1,0 +1,32 @@
+# =====================================================
+# Hostel Manager – .gitignore
+# =====================================================
+
+# ไม่อัพ setup.php (มีข้อมูล sensitive)
+setup.php
+
+# ไม่อัพ config.php จริง — ให้ใช้ config.example.php แทน
+# config.php  <-- uncomment ถ้าไม่อยากให้รหัส DB ขึ้น
+
+# ข้อมูลผู้ใช้และไฟล์ environment
+.env
+*.env
+
+# Logs
+*.log
+logs/
+
+# Editor folders
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PHP cache
+*.cache
+/vendor/
